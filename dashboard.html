@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bank credit risk | Portfolio review</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#eff3f7;color:#152f49;font:15px/1.48 "Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+header{background:#122c46;color:white;border-top:5px solid #56cfb0}
+header>div,main{max-width:1250px;margin:auto;padding:23px 30px}
+h1,h2,p{margin:0}h1{font-size:clamp(26px,3vw,39px);letter-spacing:-.04em;line-height:1.25;margin:5px 0}h2{font-size:20px;line-height:1.35;letter-spacing:-.02em}
+small,label,.tag{font-weight:700;font-size:11px;text-transform:uppercase;letter-spacing:.11em}
+.tag{color:#87dbc8}header p{color:#d4e5f3}
+.split,.filters,.legend,.controls{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.filters{margin-bottom:15px}.controls,.legend{justify-content:flex-start}
+select,button{font:600 14px "Segoe UI",Arial;border:1px solid #b7c8d6;background:white;color:#153959;padding:9px 12px;border-radius:5px;cursor:pointer}
+select{display:block;margin-top:4px}button:hover,select:hover{background:#e7eff7}
+:focus-visible{outline:3px solid #c36512;outline-offset:2px}
+.controls{align-items:flex-end}.legend{font-size:14px;font-weight:650}.a{color:#1559a1}.b{color:#007766}
+.a:before,.b:before{content:"";display:inline-block;width:10px;height:10px;background:currentColor;border-radius:50%;margin-right:6px}
+.b:before{border-radius:1px}
+.cards,.grid{display:grid;gap:14px;grid-template-columns:repeat(3,1fr)}
+.grid{grid-template-columns:1fr 1fr;margin-bottom:14px}
+section,article{border-radius:9px;background:white;border:1px solid #d6e1ec;padding:19px 22px;min-width:0}
+article{border-top:4px solid #1559a1}article:nth-child(2){border-color:#007d73}article:last-child{border-color:#506881}
+.big{font-size:32px;font-weight:700;letter-spacing:-.035em;margin:3px 0}
+.note,small,footer{color:#47617a}.note,footer{font-size:13px}.call{margin:14px 0;background:#dbf0eb;border-left:4px solid #087769;padding:13px 18px}
+svg{display:block;width:100%;min-width:405px}table{border-collapse:collapse;width:100%;font-size:14px;text-align:right;white-space:nowrap;margin-top:10px}th,td{padding:10px 9px;border-bottom:1px solid #e1e8ee}
+th{font-size:12px;color:#46607a}td:first-child,th:first-child{text-align:left}.select{padding:0;border:0;text-decoration:underline;background:transparent;color:#14645d;font-weight:600}
+.scroll{overflow:auto}tr.active{background:#e5f3ef}tbody tr:hover{background:#f0f6fb}.opposite{color:#ae4113;font-weight:650}
+section+section,footer,details{margin-top:14px}summary{cursor:pointer;color:#1559a1;font-weight:650}details p{max-width:950px;margin:10px 0}a{color:#105aa2}
+@media(max-width:850px){.grid{grid-template-columns:1fr}header>div,main{padding:16px}section,article{padding:14px}.cards{gap:8px}.big{font-size:25px}}
+@media(max-width:600px){.cards{grid-template-columns:1fr}article{display:flex;align-items:center;gap:10px;justify-content:space-between;flex-wrap:wrap}.big{font-size:22px}.controls{gap:8px}.note{font-size:12px}}
+</style></head>
+<body><header><div><div class="tag">Credit risk &nbsp; / &nbsp; U.S. commercial banks &nbsp; • &nbsp; 2015 Q1 – 2026 Q3</div>
+<h1>Where are loss rates highest?</h1>
+<p>In 2026 Q3, banks outside the largest 100 had a lower overall net charge-off rate but a higher rate on credit cards.</p></div></header>
+<main>
+<div class="filters"><div class="controls">
+<label>Loan portfolio<select id="loan"></select></label>
+<label>Quarters ahead<select id="h"><option>1</option><option>2</option><option>3</option><option>4</option></select></label>
+<button id="reset">Reset</button></div>
+<div class="legend"><span class="a">100 largest banks</span><span class="b">Other banks</span></div></div>
+<div class="cards" id="kpi"></div><p id="take" class="call" aria-live="polite"></p>
+<div class="grid">
+<section><h2>Delinquency rate</h2><p class="note">Share of balances delinquent at quarter end</p><div class="scroll" id="del"></div></section>
+<section><h2>Net charge-off rate</h2><p class="note">Net losses relative to average balances, annualized</p><div class="scroll" id="loss"></div></section></div>
+<section><div class="split"><h2>Where did net charge-off rates rise?</h2><span class="note">2026 Q3 · Select a row label to update the trends</span></div>
+<div class="scroll" id="markets"></div><p class="note">Gap = other banks minus 100 largest. Annual changes use the same quarter last year. 100 basis points (bp) = 1 percentage point.</p></section>
+<section><h2 id="timing"></h2><p class="note">Compare the direction of annual changes. A single quarter counts once per group and horizon.</p>
+<div class="scroll" id="counts"></div><p class="call" id="context"></p>
+<details><summary>Inspect paired quarters and exceptions</summary><div class="scroll" style="max-height:370px" id="pairs"></div></details>
+<details><summary>Definitions and limits</summary>
+<p>The Federal Reserve ranks the largest 100 commercial banks by consolidated assets. The remaining commercial banks form the other group. Membership and portfolio mix can change. The overall rate comes directly from the Board. The displayed loan categories are not additive.</p>
+<p>Delinquency includes loans at least 30 days past due and accruing interest, plus nonaccrual loans. Net charge-offs deduct recoveries and can be negative. Both series are seasonally adjusted. A negative net rate means recoveries exceeded charge-offs.</p>
+<p>For each quarter with a year of history, compare the year-over-year change in delinquency with the year-over-year change in the charge-off rate one to four quarters later. Exclude missing follow-up. A zero change in either measure is flat. Annual comparisons overlap, so these counts are descriptive and cannot track individual borrowers or establish causality.</p></details></section>
+<footer>Source · <a href="https://www.federalreserve.gov/releases/chargeoff/">Federal Reserve Board</a> · December 1, 2026 release · Offline companion to the Tableau workbook</footer>
+</main><script>
+const data={"All loans and leases":[[[265,48],[254,47],[241,46],[231,49],[231,50],[227,51],[218,51],[214,53],[204,53],[195,53],[192,54],[189,56],[180,53],[172,52],[165,52],[157,52],[159,54],[152,53],[150,59],[144,56],[149,59],[159,62],[167,56],[167,45],[156,38],[143,30],[135,22],[133,21],[130,24],[128,24],[125,29],[126,37],[129,43],[132,52],[140,59],[145,69],[150,71],[154,76],[157,78],[156,74],[155,73],[152,68],[148,70],[147,64],[145,62],[140,61],[137,59]],[[178,22],[168,20],[162,22],[160,23],[154,20],[154,20],[150,21],[148,25],[145,23],[136,20],[134,20],[128,21],[132,19],[129,18],[128,18],[126,17],[127,18],[133,22],[124,21],[129,21],[151,29],[128,24],[123,21],[121,18],[112,14],[104,12],[100,11],[96,11],[97,12],[93,13],[93,15],[92,17],[90,22],[94,23],[102,25],[108,26],[113,29],[121,29],[126,28],[127,29],[138,30],[138,33],[137,33],[141,32],[146,34],[147,30],[150,34]]],"Credit cards":[[[206,288],[206,289],[208,295],[214,293],[211,298],[219,300],[227,309],[234,335],[236,348],[246,347],[249,347],[243,354],[244,366],[245,352],[245,357],[250,364],[248,356],[248,355],[254,377],[248,371],[255,354],[236,367],[188,357],[202,262],[180,270],[151,231],[144,175],[147,156],[158,160],[170,174],[189,199],[210,231],[232,275],[261,307],[281,352],[296,395],[303,420],[310,442],[308,458],[297,452],[293,427],[292,405],[287,406],[283,403],[280,367],[274,370],[271,354]],[[340,359],[351,365],[354,379],[280,345],[303,366],[309,378],[306,379],[329,465],[353,474],[403,468],[543,789],[557,734],[607,769],[618,756],[592,781],[561,759],[554,711],[657,660],[601,676],[668,708],[716,741],[562,774],[510,655],[504,568],[462,492],[419,497],[432,425],[461,450],[517,490],[599,569],[687,635],[686,691],[725,816],[744,859],[754,865],[785,939],[780,953],[778,950],[744,947],[714,928],[719,891],[707,862],[672,882],[660,826],[645,804],[652,778],[673,756]]],"Other consumer":[[[196,67],[188,68],[188,66],[189,72],[188,74],[192,73],[189,79],[197,85],[198,107],[201,83],[208,92],[206,88],[209,88],[208,91],[217,90],[221,92],[216,88],[220,93],[217,102],[215,94],[229,93],[170,92],[172,59],[182,56],[160,55],[155,28],[158,29],[152,36],[169,42],[185,46],[188,65],[197,87],[208,78],[208,104],[214,103],[220,112],[218,112],[225,117],[225,116],[254,115],[248,118],[247,117],[243,117],[236,112],[236,115],[243,118],[241,132]],[[171,59],[171,63],[171,65],[166,66],[173,70],[177,73],[174,72],[183,84],[177,75],[169,75],[164,70],[159,72],[154,78],[152,69],[154,67],[155,63],[153,69],[153,71],[149,72],[150,62],[165,74],[119,85],[131,45],[136,45],[115,37],[110,33],[107,42],[114,31],[122,50],[131,59],[131,69],[137,92],[146,90],[158,109],[175,134],[177,131],[182,138],[181,143],[181,138],[183,141],[182,147],[181,148],[178,147],[176,173],[175,147],[174,147],[172,150]]],"Commercial and industrial":[[[61,16],[69,21],[77,24],[90,31],[145,43],[154,44],[154,44],[149,38],[147,32],[128,36],[118,32],[111,34],[102,28],[97,24],[87,24],[84,27],[110,29],[98,30],[106,42],[103,37],[105,56],[131,63],[135,55],[128,46],[123,30],[107,22],[101,16],[107,10],[98,12],[96,14],[104,16],[91,24],[90,27],[94,31],[90,38],[94,43],[103,43],[106,48],[109,56],[119,51],[117,56],[119,57],[125,58],[126,55],[125,59],[117,59],[115,54]],[[151,24],[154,24],[166,30],[176,36],[184,45],[195,45],[194,51],[204,58],[202,49],[181,46],[177,46],[155,46],[168,41],[171,56],[168,33],[155,31],[159,35],[164,43],[152,51],[145,35],[188,51],[114,36],[111,31],[106,27],[91,20],[103,17],[115,14],[135,17],[152,12],[149,15],[165,16],[162,19],[141,30],[138,32],[140,45],[143,39],[156,45],[164,52],[168,47],[171,53],[187,54],[182,62],[175,52],[178,57],[179,59],[187,49],[198,61]]],"Commercial real estate":[[[118,1],[105,1],[95,-2],[86,-4],[80,-3],[75,-1],[69,-4],[70,-1],[65,0],[64,-1],[65,2],[64,1],[64,0],[61,1],[59,3],[60,-1],[59,6],[56,1],[59,0],[56,0],[70,2],[88,9],[104,15],[127,16],[109,11],[102,6],[99,3],[89,0],[90,4],[86,-1],[74,2],[83,3],[98,13],[105,26],[133,21],[144,37],[151,34],[178,42],[190,35],[197,38],[194,31],[189,24],[187,25],[184,21],[178,18],[169,17],[160,20]],[[173,10],[158,9],[143,11],[133,9],[123,3],[116,4],[113,3],[106,5],[99,2],[96,3],[94,3],[89,4],[91,1],[87,1],[86,2],[85,3],[84,6],[84,4],[84,4],[83,3],[104,10],[98,7],[95,8],[95,6],[88,5],[80,4],[70,4],[61,3],[56,1],[52,0],[47,1],[47,2],[50,1],[56,2],[66,3],[74,5],[79,7],[91,6],[98,5],[100,7],[108,10],[111,11],[114,13],[121,7],[125,12],[127,10],[131,12]]],"Residential real estate":[[[710,29],[664,23],[616,18],[583,21],[542,13],[518,12],[493,12],[467,6],[440,5],[413,5],[409,5],[400,1],[392,1],[361,-1],[332,-2],[314,-2],[298,-1],[283,-3],[266,-5],[251,0],[250,-4],[275,0],[313,0],[303,-4],[294,-5],[274,-5],[255,-5],[254,-3],[230,-3],[214,-3],[202,-3],[197,-3],[192,-2],[189,1],[189,0],[185,-1],[186,-1],[187,-1],[188,-1],[192,-1],[188,-1],[190,-1],[191,0],[190,-1],[199,-1],[196,0],[191,0]],[[228,15],[211,12],[206,10],[210,10],[201,9],[197,7],[188,7],[180,5],[176,7],[166,6],[166,4],[165,4],[157,3],[155,3],[157,3],[152,3],[148,3],[158,3],[154,3],[156,3],[171,4],[162,2],[154,2],[159,1],[149,1],[137,-1],[130,-1],[118,-1],[117,-1],[113,-1],[106,0],[103,0],[100,1],[103,1],[109,0],[113,0],[114,1],[120,1],[126,1],[128,1],[133,1],[133,1],[136,1],[141,2],[145,2],[146,2],[146,2]]],"Farmland real estate":[[[200,0],[232,-10],[196,0],[202,0],[197,3],[215,0],[259,3],[284,2],[328,2],[303,5],[308,-1],[315,1],[297,-13],[309,2],[300,16],[295,10],[303,30],[303,5],[299,12],[307,6],[291,6],[305,21],[303,-3],[301,-2],[325,1],[266,-10],[270,-1],[241,18],[214,7],[192,-9],[152,1],[130,-15],[94,0],[77,5],[74,-2],[75,1],[77,-4],[134,3],[131,78],[151,-4],[170,5],[150,4],[155,12],[139,9],[148,2],[144,4],[143,-2]],[[147,3],[139,2],[132,3],[139,1],[153,3],[157,4],[157,2],[165,2],[169,6],[167,6],[179,4],[170,6],[181,3],[192,3],[202,4],[213,6],[208,5],[216,5],[207,6],[224,9],[249,6],[250,7],[234,7],[205,4],[181,1],[164,3],[152,3],[140,2],[113,4],[106,1],[99,2],[98,-1],[89,2],[94,0],[103,0],[103,3],[104,1],[103,1],[108,1],[115,1],[128,1],[132,2],[127,1],[129,0],[131,2],[133,1],[140,1]]],"Agricultural loans":[[[127,5],[133,13],[97,-1],[143,-4],[154,41],[160,22],[206,14],[244,39],[260,28],[253,42],[268,28],[252,35],[272,34],[296,46],[285,93],[257,-2],[251,41],[251,25],[299,23],[227,33],[217,27],[290,34],[237,100],[250,37],[230,7],[212,-5],[168,-7],[177,-14],[183,19],[140,12],[164,-4],[173,-14],[131,42],[115,-8],[100,12],[120,2],[200,36],[169,103],[287,18],[227,93],[168,44],[183,29],[148,21],[171,73],[170,23],[151,46],[149,36]],[[67,5],[65,5],[66,6],[75,8],[92,17],[93,13],[100,17],[106,20],[113,16],[112,18],[115,13],[116,13],[127,14],[131,18],[136,17],[146,19],[147,18],[164,28],[158,21],[205,18],[192,22],[197,18],[196,30],[159,15],[144,6],[128,18],[116,3],[109,5],[90,6],[76,1],[65,1],[62,2],[60,4],[68,4],[70,3],[64,8],[72,4],[69,4],[76,15],[76,3],[103,11],[96,17],[98,8],[98,7],[96,9],[98,9],[99,15]]],"Leases":[[[71,15],[74,11],[75,16],[77,19],[91,32],[97,21],[102,21],[105,16],[100,13],[95,15],[97,14],[99,17],[92,14],[101,15],[103,14],[102,14],[120,22],[109,17],[116,15],[130,25],[130,26],[157,53],[143,83],[149,45],[155,31],[137,17],[121,3],[104,9],[98,30],[100,4],[101,6],[91,8],[90,6],[89,9],[94,13],[94,13],[95,18],[108,22],[96,22],[102,28],[101,21],[101,21],[106,27],[117,20],[114,33],[118,32],[121,26]],[[91,49],[91,45],[127,33],[131,58],[138,44],[142,58],[118,40],[108,39],[110,41],[116,46],[129,54],[134,31],[139,39],[122,49],[100,40],[122,41],[119,30],[110,29],[94,35],[86,27],[101,48],[129,41],[131,49],[110,58],[97,31],[88,16],[93,19],[112,13],[88,12],[94,31],[96,9],[144,7],[128,54],[148,45],[167,49],[185,53],[215,51],[203,45],[215,106],[201,84],[216,65],[193,83],[183,87],[163,153],[141,62],[131,92],[127,61]]]};
+const $=s=>document.getElementById(s), groups=['100 largest','Other banks'];
+const bp=n=>(n>0?'+':'')+n+' bp', pct=n=>(n/100).toFixed(2)+'%',period=i=>(2015+Math.floor(i/4))+' Q'+(i%4+1);
+const yoy=(a,i,k)=>a[i][k]-a[i-4][k];
+function table(cols,rows){
+ return '<table><thead><tr>'+cols.map(x=>'<th>'+x+'</th>').join('')+'</tr></thead><tbody>'+rows.join('')+'</tbody></table>';
+}
+const row=(xs,c='')=>'<tr class="'+c+'">'+xs.map(v=>'<td>'+v+'</td>').join('')+'</tr>';
+function chart(series,k){
+ const vals=series.flatMap(a=>a.map(v=>v[k]));
+ const step=[5,10,20,25,50,100,200,250,300,400,500].find(s=>(Math.max(0,...vals)-Math.min(0,...vals))<=5*s);
+ const low=Math.floor(Math.min(0,...vals)/step)*step, high=Math.ceil(Math.max(...vals)/step)*step;
+ const x=i=>56+444*i/46,y=n=>18+184*(high-n)/(high-low);
+ let out='<svg viewBox="0 0 525 243" role="img" aria-label="'+$('loan').value+' '+(k?'net charge-off':'delinquency')+' rate by bank group. Hover over a point for the rate.">';
+ for(let m=low;m<=high;m+=step)out+='<path d="M56 '+y(m)+'H500" stroke="'+(m?'#dae4ef':'#7891a1')+'"/><text x="47" y="'+(y(m)+4)+'" text-anchor="end" font-size="12" fill="#42566b">'+pct(m)+'</text>';
+ for(let i=0;i<46;i+=8)out+='<text x="'+x(i)+'" y="229" text-anchor="middle" font-size="12" fill="#42566b">'+period(i).slice(0,4)+'</text>';
+ series.forEach((a,g)=>{
+  const color=g?'#007d73':'#1559a1';
+  out+='<polyline stroke="'+color+'" stroke-width="2.8" fill="none" points="'+a.map((v,i)=>x(i)+','+y(v[k])).join(' ')+'"/>';
+  a.forEach((v,i)=>{out+='<rect x="'+(x(i)-3)+'" y="'+(y(v[k])-3)+'" width="6" height="6" rx="'+(g?0:3)+'" fill="'+color+'"><title>'+groups[g]+' · '+period(i)+' · '+pct(v[k])+'</title></rect>'});
+ });
+ return out+'</svg>';
+}
+function render(){
+ const p=$('loan').value,a=data[p],h=+$('h').value,end=46;
+ const rate=a.map(xs=>xs[end][1]),gap=rate[1]-rate[0],change=a.map(xs=>yoy(xs,end,1));
+ const card=(t,m,b)=>'<article><small>'+t+'</small><div class="big">'+m+'</div><p class="note">'+b+'</p></article>';
+ $('kpi').innerHTML=groups.map((g,i)=>card(g+' · net charge-offs',pct(rate[i]),bp(change[i])+' year over year')).join('')+card('2026 Q3 · gap',bp(gap),'Other banks minus 100 largest');
+ $('take').textContent=p+'  /  '+(gap?'The net charge-off rate was higher at '+(gap>0?'other banks.':'the 100 largest banks.'):'Both groups had the same net charge-off rate.')+' At other banks it '+(change[1]?'moved from '+pct(a[1][42][1])+' to '+pct(rate[1])+' over the year.':'was unchanged over the year.');
+ $('del').innerHTML=chart(a,0);$('loss').innerHTML=chart(a,1);
+ $('markets').innerHTML=table(['Portfolio','100 largest','Annual Δ','Other banks','Annual Δ','Gap'],Object.entries(data).map(([name,[l,r]])=>row(['<button class="select" data-loan="'+name+'">'+name+'</button>',pct(l[end][1]),bp(yoy(l,end,1)),pct(r[end][1]),bp(yoy(r,end,1)),bp(r[end][1]-l[end][1])],p===name?'active':'')));
+ $('timing').textContent='When delinquency rose, did losses rise '+h+' quarter'+(h>1?'s':'')+' later?';
+ const all=[],totals=[];
+ a.forEach((xs,g)=>{
+  let same=0,flat=0,opp=0,rise=0,both=0;
+  for(let i=4;i<=end-h;i++){
+   let x=yoy(xs,i,0),z=yoy(xs,i+h,1);
+   if(x*z===0)flat++;else if(x*z>0)same++;else opp++;
+   if(x>0){rise++;if(z>0)both++}
+   all.push(row([groups[g],period(i),pct(xs[i][0]),bp(x),period(i+h),pct(xs[i+h][1]),bp(z),x*z<0?'Opposite':x*z>0?'Same':'Flat'],x*z<0?'opposite':''));
+  }
+  totals.push(row([groups[g],same+opp+flat,same,opp,flat,rise,both]));
+ });
+ $('counts').innerHTML=table(['Group','Pairs','Same direction','Opposite','Flat','Delinquency rose','Both rose'],totals);
+ $('context').textContent='The last '+h+' starting quarter'+(h>1?'s lack':' lacks')+' a complete follow-up. These observations overlap and do not track individual loans.';
+ $('pairs').innerHTML=table(['Group','Start','Delinquency','Annual Δ','Follow-up','Net charge-offs','Annual Δ','Direction'],all);
+}
+$('loan').innerHTML=Object.keys(data).map(k=>'<option>'+k+'</option>').join('');
+$('loan').onchange=render;$('h').onchange=render;
+$('reset').onclick=()=>{$('loan').value='Credit cards';$('h').value='1';render()};
+document.addEventListener('click',e=>{if(e.target.dataset.loan){$('loan').value=e.target.dataset.loan;render()}});
+$('reset').onclick();
+</script></body></html>

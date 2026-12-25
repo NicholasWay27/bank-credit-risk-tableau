@@ -1,0 +1,847 @@
+Quarter,Bank group,Portfolio,Delinquency bp,Charge offs bp
+2015-01-01,100 largest,All loans and leases,265,48
+2015-01-01,100 largest,Credit cards,206,288
+2015-01-01,100 largest,Other consumer,196,67
+2015-01-01,100 largest,Commercial and industrial,61,16
+2015-01-01,100 largest,Commercial real estate,118,1
+2015-01-01,100 largest,Residential real estate,710,29
+2015-01-01,100 largest,Farmland real estate,200,0
+2015-01-01,100 largest,Agricultural loans,127,5
+2015-01-01,100 largest,Leases,71,15
+2015-04-01,100 largest,All loans and leases,254,47
+2015-04-01,100 largest,Credit cards,206,289
+2015-04-01,100 largest,Other consumer,188,68
+2015-04-01,100 largest,Commercial and industrial,69,21
+2015-04-01,100 largest,Commercial real estate,105,1
+2015-04-01,100 largest,Residential real estate,664,23
+2015-04-01,100 largest,Farmland real estate,232,-10
+2015-04-01,100 largest,Agricultural loans,133,13
+2015-04-01,100 largest,Leases,74,11
+2015-07-01,100 largest,All loans and leases,241,46
+2015-07-01,100 largest,Credit cards,208,295
+2015-07-01,100 largest,Other consumer,188,66
+2015-07-01,100 largest,Commercial and industrial,77,24
+2015-07-01,100 largest,Commercial real estate,95,-2
+2015-07-01,100 largest,Residential real estate,616,18
+2015-07-01,100 largest,Farmland real estate,196,0
+2015-07-01,100 largest,Agricultural loans,97,-1
+2015-07-01,100 largest,Leases,75,16
+2015-10-01,100 largest,All loans and leases,231,49
+2015-10-01,100 largest,Credit cards,214,293
+2015-10-01,100 largest,Other consumer,189,72
+2015-10-01,100 largest,Commercial and industrial,90,31
+2015-10-01,100 largest,Commercial real estate,86,-4
+2015-10-01,100 largest,Residential real estate,583,21
+2015-10-01,100 largest,Farmland real estate,202,0
+2015-10-01,100 largest,Agricultural loans,143,-4
+2015-10-01,100 largest,Leases,77,19
+2016-01-01,100 largest,All loans and leases,231,50
+2016-01-01,100 largest,Credit cards,211,298
+2016-01-01,100 largest,Other consumer,188,74
+2016-01-01,100 largest,Commercial and industrial,145,43
+2016-01-01,100 largest,Commercial real estate,80,-3
+2016-01-01,100 largest,Residential real estate,542,13
+2016-01-01,100 largest,Farmland real estate,197,3
+2016-01-01,100 largest,Agricultural loans,154,41
+2016-01-01,100 largest,Leases,91,32
+2016-04-01,100 largest,All loans and leases,227,51
+2016-04-01,100 largest,Credit cards,219,300
+2016-04-01,100 largest,Other consumer,192,73
+2016-04-01,100 largest,Commercial and industrial,154,44
+2016-04-01,100 largest,Commercial real estate,75,-1
+2016-04-01,100 largest,Residential real estate,518,12
+2016-04-01,100 largest,Farmland real estate,215,0
+2016-04-01,100 largest,Agricultural loans,160,22
+2016-04-01,100 largest,Leases,97,21
+2016-07-01,100 largest,All loans and leases,218,51
+2016-07-01,100 largest,Credit cards,227,309
+2016-07-01,100 largest,Other consumer,189,79
+2016-07-01,100 largest,Commercial and industrial,154,44
+2016-07-01,100 largest,Commercial real estate,69,-4
+2016-07-01,100 largest,Residential real estate,493,12
+2016-07-01,100 largest,Farmland real estate,259,3
+2016-07-01,100 largest,Agricultural loans,206,14
+2016-07-01,100 largest,Leases,102,21
+2016-10-01,100 largest,All loans and leases,214,53
+2016-10-01,100 largest,Credit cards,234,335
+2016-10-01,100 largest,Other consumer,197,85
+2016-10-01,100 largest,Commercial and industrial,149,38
+2016-10-01,100 largest,Commercial real estate,70,-1
+2016-10-01,100 largest,Residential real estate,467,6
+2016-10-01,100 largest,Farmland real estate,284,2
+2016-10-01,100 largest,Agricultural loans,244,39
+2016-10-01,100 largest,Leases,105,16
+2017-01-01,100 largest,All loans and leases,204,53
+2017-01-01,100 largest,Credit cards,236,348
+2017-01-01,100 largest,Other consumer,198,107
+2017-01-01,100 largest,Commercial and industrial,147,32
+2017-01-01,100 largest,Commercial real estate,65,0
+2017-01-01,100 largest,Residential real estate,440,5
+2017-01-01,100 largest,Farmland real estate,328,2
+2017-01-01,100 largest,Agricultural loans,260,28
+2017-01-01,100 largest,Leases,100,13
+2017-04-01,100 largest,All loans and leases,195,53
+2017-04-01,100 largest,Credit cards,246,347
+2017-04-01,100 largest,Other consumer,201,83
+2017-04-01,100 largest,Commercial and industrial,128,36
+2017-04-01,100 largest,Commercial real estate,64,-1
+2017-04-01,100 largest,Residential real estate,413,5
+2017-04-01,100 largest,Farmland real estate,303,5
+2017-04-01,100 largest,Agricultural loans,253,42
+2017-04-01,100 largest,Leases,95,15
+2017-07-01,100 largest,All loans and leases,192,54
+2017-07-01,100 largest,Credit cards,249,347
+2017-07-01,100 largest,Other consumer,208,92
+2017-07-01,100 largest,Commercial and industrial,118,32
+2017-07-01,100 largest,Commercial real estate,65,2
+2017-07-01,100 largest,Residential real estate,409,5
+2017-07-01,100 largest,Farmland real estate,308,-1
+2017-07-01,100 largest,Agricultural loans,268,28
+2017-07-01,100 largest,Leases,97,14
+2017-10-01,100 largest,All loans and leases,189,56
+2017-10-01,100 largest,Credit cards,243,354
+2017-10-01,100 largest,Other consumer,206,88
+2017-10-01,100 largest,Commercial and industrial,111,34
+2017-10-01,100 largest,Commercial real estate,64,1
+2017-10-01,100 largest,Residential real estate,400,1
+2017-10-01,100 largest,Farmland real estate,315,1
+2017-10-01,100 largest,Agricultural loans,252,35
+2017-10-01,100 largest,Leases,99,17
+2018-01-01,100 largest,All loans and leases,180,53
+2018-01-01,100 largest,Credit cards,244,366
+2018-01-01,100 largest,Other consumer,209,88
+2018-01-01,100 largest,Commercial and industrial,102,28
+2018-01-01,100 largest,Commercial real estate,64,0
+2018-01-01,100 largest,Residential real estate,392,1
+2018-01-01,100 largest,Farmland real estate,297,-13
+2018-01-01,100 largest,Agricultural loans,272,34
+2018-01-01,100 largest,Leases,92,14
+2018-04-01,100 largest,All loans and leases,172,52
+2018-04-01,100 largest,Credit cards,245,352
+2018-04-01,100 largest,Other consumer,208,91
+2018-04-01,100 largest,Commercial and industrial,97,24
+2018-04-01,100 largest,Commercial real estate,61,1
+2018-04-01,100 largest,Residential real estate,361,-1
+2018-04-01,100 largest,Farmland real estate,309,2
+2018-04-01,100 largest,Agricultural loans,296,46
+2018-04-01,100 largest,Leases,101,15
+2018-07-01,100 largest,All loans and leases,165,52
+2018-07-01,100 largest,Credit cards,245,357
+2018-07-01,100 largest,Other consumer,217,90
+2018-07-01,100 largest,Commercial and industrial,87,24
+2018-07-01,100 largest,Commercial real estate,59,3
+2018-07-01,100 largest,Residential real estate,332,-2
+2018-07-01,100 largest,Farmland real estate,300,16
+2018-07-01,100 largest,Agricultural loans,285,93
+2018-07-01,100 largest,Leases,103,14
+2018-10-01,100 largest,All loans and leases,157,52
+2018-10-01,100 largest,Credit cards,250,364
+2018-10-01,100 largest,Other consumer,221,92
+2018-10-01,100 largest,Commercial and industrial,84,27
+2018-10-01,100 largest,Commercial real estate,60,-1
+2018-10-01,100 largest,Residential real estate,314,-2
+2018-10-01,100 largest,Farmland real estate,295,10
+2018-10-01,100 largest,Agricultural loans,257,-2
+2018-10-01,100 largest,Leases,102,14
+2019-01-01,100 largest,All loans and leases,159,54
+2019-01-01,100 largest,Credit cards,248,356
+2019-01-01,100 largest,Other consumer,216,88
+2019-01-01,100 largest,Commercial and industrial,110,29
+2019-01-01,100 largest,Commercial real estate,59,6
+2019-01-01,100 largest,Residential real estate,298,-1
+2019-01-01,100 largest,Farmland real estate,303,30
+2019-01-01,100 largest,Agricultural loans,251,41
+2019-01-01,100 largest,Leases,120,22
+2019-04-01,100 largest,All loans and leases,152,53
+2019-04-01,100 largest,Credit cards,248,355
+2019-04-01,100 largest,Other consumer,220,93
+2019-04-01,100 largest,Commercial and industrial,98,30
+2019-04-01,100 largest,Commercial real estate,56,1
+2019-04-01,100 largest,Residential real estate,283,-3
+2019-04-01,100 largest,Farmland real estate,303,5
+2019-04-01,100 largest,Agricultural loans,251,25
+2019-04-01,100 largest,Leases,109,17
+2019-07-01,100 largest,All loans and leases,150,59
+2019-07-01,100 largest,Credit cards,254,377
+2019-07-01,100 largest,Other consumer,217,102
+2019-07-01,100 largest,Commercial and industrial,106,42
+2019-07-01,100 largest,Commercial real estate,59,0
+2019-07-01,100 largest,Residential real estate,266,-5
+2019-07-01,100 largest,Farmland real estate,299,12
+2019-07-01,100 largest,Agricultural loans,299,23
+2019-07-01,100 largest,Leases,116,15
+2019-10-01,100 largest,All loans and leases,144,56
+2019-10-01,100 largest,Credit cards,248,371
+2019-10-01,100 largest,Other consumer,215,94
+2019-10-01,100 largest,Commercial and industrial,103,37
+2019-10-01,100 largest,Commercial real estate,56,0
+2019-10-01,100 largest,Residential real estate,251,0
+2019-10-01,100 largest,Farmland real estate,307,6
+2019-10-01,100 largest,Agricultural loans,227,33
+2019-10-01,100 largest,Leases,130,25
+2020-01-01,100 largest,All loans and leases,149,59
+2020-01-01,100 largest,Credit cards,255,354
+2020-01-01,100 largest,Other consumer,229,93
+2020-01-01,100 largest,Commercial and industrial,105,56
+2020-01-01,100 largest,Commercial real estate,70,2
+2020-01-01,100 largest,Residential real estate,250,-4
+2020-01-01,100 largest,Farmland real estate,291,6
+2020-01-01,100 largest,Agricultural loans,217,27
+2020-01-01,100 largest,Leases,130,26
+2020-04-01,100 largest,All loans and leases,159,62
+2020-04-01,100 largest,Credit cards,236,367
+2020-04-01,100 largest,Other consumer,170,92
+2020-04-01,100 largest,Commercial and industrial,131,63
+2020-04-01,100 largest,Commercial real estate,88,9
+2020-04-01,100 largest,Residential real estate,275,0
+2020-04-01,100 largest,Farmland real estate,305,21
+2020-04-01,100 largest,Agricultural loans,290,34
+2020-04-01,100 largest,Leases,157,53
+2020-07-01,100 largest,All loans and leases,167,56
+2020-07-01,100 largest,Credit cards,188,357
+2020-07-01,100 largest,Other consumer,172,59
+2020-07-01,100 largest,Commercial and industrial,135,55
+2020-07-01,100 largest,Commercial real estate,104,15
+2020-07-01,100 largest,Residential real estate,313,0
+2020-07-01,100 largest,Farmland real estate,303,-3
+2020-07-01,100 largest,Agricultural loans,237,100
+2020-07-01,100 largest,Leases,143,83
+2020-10-01,100 largest,All loans and leases,167,45
+2020-10-01,100 largest,Credit cards,202,262
+2020-10-01,100 largest,Other consumer,182,56
+2020-10-01,100 largest,Commercial and industrial,128,46
+2020-10-01,100 largest,Commercial real estate,127,16
+2020-10-01,100 largest,Residential real estate,303,-4
+2020-10-01,100 largest,Farmland real estate,301,-2
+2020-10-01,100 largest,Agricultural loans,250,37
+2020-10-01,100 largest,Leases,149,45
+2021-01-01,100 largest,All loans and leases,156,38
+2021-01-01,100 largest,Credit cards,180,270
+2021-01-01,100 largest,Other consumer,160,55
+2021-01-01,100 largest,Commercial and industrial,123,30
+2021-01-01,100 largest,Commercial real estate,109,11
+2021-01-01,100 largest,Residential real estate,294,-5
+2021-01-01,100 largest,Farmland real estate,325,1
+2021-01-01,100 largest,Agricultural loans,230,7
+2021-01-01,100 largest,Leases,155,31
+2021-04-01,100 largest,All loans and leases,143,30
+2021-04-01,100 largest,Credit cards,151,231
+2021-04-01,100 largest,Other consumer,155,28
+2021-04-01,100 largest,Commercial and industrial,107,22
+2021-04-01,100 largest,Commercial real estate,102,6
+2021-04-01,100 largest,Residential real estate,274,-5
+2021-04-01,100 largest,Farmland real estate,266,-10
+2021-04-01,100 largest,Agricultural loans,212,-5
+2021-04-01,100 largest,Leases,137,17
+2021-07-01,100 largest,All loans and leases,135,22
+2021-07-01,100 largest,Credit cards,144,175
+2021-07-01,100 largest,Other consumer,158,29
+2021-07-01,100 largest,Commercial and industrial,101,16
+2021-07-01,100 largest,Commercial real estate,99,3
+2021-07-01,100 largest,Residential real estate,255,-5
+2021-07-01,100 largest,Farmland real estate,270,-1
+2021-07-01,100 largest,Agricultural loans,168,-7
+2021-07-01,100 largest,Leases,121,3
+2021-10-01,100 largest,All loans and leases,133,21
+2021-10-01,100 largest,Credit cards,147,156
+2021-10-01,100 largest,Other consumer,152,36
+2021-10-01,100 largest,Commercial and industrial,107,10
+2021-10-01,100 largest,Commercial real estate,89,0
+2021-10-01,100 largest,Residential real estate,254,-3
+2021-10-01,100 largest,Farmland real estate,241,18
+2021-10-01,100 largest,Agricultural loans,177,-14
+2021-10-01,100 largest,Leases,104,9
+2022-01-01,100 largest,All loans and leases,130,24
+2022-01-01,100 largest,Credit cards,158,160
+2022-01-01,100 largest,Other consumer,169,42
+2022-01-01,100 largest,Commercial and industrial,98,12
+2022-01-01,100 largest,Commercial real estate,90,4
+2022-01-01,100 largest,Residential real estate,230,-3
+2022-01-01,100 largest,Farmland real estate,214,7
+2022-01-01,100 largest,Agricultural loans,183,19
+2022-01-01,100 largest,Leases,98,30
+2022-04-01,100 largest,All loans and leases,128,24
+2022-04-01,100 largest,Credit cards,170,174
+2022-04-01,100 largest,Other consumer,185,46
+2022-04-01,100 largest,Commercial and industrial,96,14
+2022-04-01,100 largest,Commercial real estate,86,-1
+2022-04-01,100 largest,Residential real estate,214,-3
+2022-04-01,100 largest,Farmland real estate,192,-9
+2022-04-01,100 largest,Agricultural loans,140,12
+2022-04-01,100 largest,Leases,100,4
+2022-07-01,100 largest,All loans and leases,125,29
+2022-07-01,100 largest,Credit cards,189,199
+2022-07-01,100 largest,Other consumer,188,65
+2022-07-01,100 largest,Commercial and industrial,104,16
+2022-07-01,100 largest,Commercial real estate,74,2
+2022-07-01,100 largest,Residential real estate,202,-3
+2022-07-01,100 largest,Farmland real estate,152,1
+2022-07-01,100 largest,Agricultural loans,164,-4
+2022-07-01,100 largest,Leases,101,6
+2022-10-01,100 largest,All loans and leases,126,37
+2022-10-01,100 largest,Credit cards,210,231
+2022-10-01,100 largest,Other consumer,197,87
+2022-10-01,100 largest,Commercial and industrial,91,24
+2022-10-01,100 largest,Commercial real estate,83,3
+2022-10-01,100 largest,Residential real estate,197,-3
+2022-10-01,100 largest,Farmland real estate,130,-15
+2022-10-01,100 largest,Agricultural loans,173,-14
+2022-10-01,100 largest,Leases,91,8
+2023-01-01,100 largest,All loans and leases,129,43
+2023-01-01,100 largest,Credit cards,232,275
+2023-01-01,100 largest,Other consumer,208,78
+2023-01-01,100 largest,Commercial and industrial,90,27
+2023-01-01,100 largest,Commercial real estate,98,13
+2023-01-01,100 largest,Residential real estate,192,-2
+2023-01-01,100 largest,Farmland real estate,94,0
+2023-01-01,100 largest,Agricultural loans,131,42
+2023-01-01,100 largest,Leases,90,6
+2023-04-01,100 largest,All loans and leases,132,52
+2023-04-01,100 largest,Credit cards,261,307
+2023-04-01,100 largest,Other consumer,208,104
+2023-04-01,100 largest,Commercial and industrial,94,31
+2023-04-01,100 largest,Commercial real estate,105,26
+2023-04-01,100 largest,Residential real estate,189,1
+2023-04-01,100 largest,Farmland real estate,77,5
+2023-04-01,100 largest,Agricultural loans,115,-8
+2023-04-01,100 largest,Leases,89,9
+2023-07-01,100 largest,All loans and leases,140,59
+2023-07-01,100 largest,Credit cards,281,352
+2023-07-01,100 largest,Other consumer,214,103
+2023-07-01,100 largest,Commercial and industrial,90,38
+2023-07-01,100 largest,Commercial real estate,133,21
+2023-07-01,100 largest,Residential real estate,189,0
+2023-07-01,100 largest,Farmland real estate,74,-2
+2023-07-01,100 largest,Agricultural loans,100,12
+2023-07-01,100 largest,Leases,94,13
+2023-10-01,100 largest,All loans and leases,145,69
+2023-10-01,100 largest,Credit cards,296,395
+2023-10-01,100 largest,Other consumer,220,112
+2023-10-01,100 largest,Commercial and industrial,94,43
+2023-10-01,100 largest,Commercial real estate,144,37
+2023-10-01,100 largest,Residential real estate,185,-1
+2023-10-01,100 largest,Farmland real estate,75,1
+2023-10-01,100 largest,Agricultural loans,120,2
+2023-10-01,100 largest,Leases,94,13
+2024-01-01,100 largest,All loans and leases,150,71
+2024-01-01,100 largest,Credit cards,303,420
+2024-01-01,100 largest,Other consumer,218,112
+2024-01-01,100 largest,Commercial and industrial,103,43
+2024-01-01,100 largest,Commercial real estate,151,34
+2024-01-01,100 largest,Residential real estate,186,-1
+2024-01-01,100 largest,Farmland real estate,77,-4
+2024-01-01,100 largest,Agricultural loans,200,36
+2024-01-01,100 largest,Leases,95,18
+2024-04-01,100 largest,All loans and leases,154,76
+2024-04-01,100 largest,Credit cards,310,442
+2024-04-01,100 largest,Other consumer,225,117
+2024-04-01,100 largest,Commercial and industrial,106,48
+2024-04-01,100 largest,Commercial real estate,178,42
+2024-04-01,100 largest,Residential real estate,187,-1
+2024-04-01,100 largest,Farmland real estate,134,3
+2024-04-01,100 largest,Agricultural loans,169,103
+2024-04-01,100 largest,Leases,108,22
+2024-07-01,100 largest,All loans and leases,157,78
+2024-07-01,100 largest,Credit cards,308,458
+2024-07-01,100 largest,Other consumer,225,116
+2024-07-01,100 largest,Commercial and industrial,109,56
+2024-07-01,100 largest,Commercial real estate,190,35
+2024-07-01,100 largest,Residential real estate,188,-1
+2024-07-01,100 largest,Farmland real estate,131,78
+2024-07-01,100 largest,Agricultural loans,287,18
+2024-07-01,100 largest,Leases,96,22
+2024-10-01,100 largest,All loans and leases,156,74
+2024-10-01,100 largest,Credit cards,297,452
+2024-10-01,100 largest,Other consumer,254,115
+2024-10-01,100 largest,Commercial and industrial,119,51
+2024-10-01,100 largest,Commercial real estate,197,38
+2024-10-01,100 largest,Residential real estate,192,-1
+2024-10-01,100 largest,Farmland real estate,151,-4
+2024-10-01,100 largest,Agricultural loans,227,93
+2024-10-01,100 largest,Leases,102,28
+2025-01-01,100 largest,All loans and leases,155,73
+2025-01-01,100 largest,Credit cards,293,427
+2025-01-01,100 largest,Other consumer,248,118
+2025-01-01,100 largest,Commercial and industrial,117,56
+2025-01-01,100 largest,Commercial real estate,194,31
+2025-01-01,100 largest,Residential real estate,188,-1
+2025-01-01,100 largest,Farmland real estate,170,5
+2025-01-01,100 largest,Agricultural loans,168,44
+2025-01-01,100 largest,Leases,101,21
+2025-04-01,100 largest,All loans and leases,152,68
+2025-04-01,100 largest,Credit cards,292,405
+2025-04-01,100 largest,Other consumer,247,117
+2025-04-01,100 largest,Commercial and industrial,119,57
+2025-04-01,100 largest,Commercial real estate,189,24
+2025-04-01,100 largest,Residential real estate,190,-1
+2025-04-01,100 largest,Farmland real estate,150,4
+2025-04-01,100 largest,Agricultural loans,183,29
+2025-04-01,100 largest,Leases,101,21
+2025-07-01,100 largest,All loans and leases,148,70
+2025-07-01,100 largest,Credit cards,287,406
+2025-07-01,100 largest,Other consumer,243,117
+2025-07-01,100 largest,Commercial and industrial,125,58
+2025-07-01,100 largest,Commercial real estate,187,25
+2025-07-01,100 largest,Residential real estate,191,0
+2025-07-01,100 largest,Farmland real estate,155,12
+2025-07-01,100 largest,Agricultural loans,148,21
+2025-07-01,100 largest,Leases,106,27
+2025-10-01,100 largest,All loans and leases,147,64
+2025-10-01,100 largest,Credit cards,283,403
+2025-10-01,100 largest,Other consumer,236,112
+2025-10-01,100 largest,Commercial and industrial,126,55
+2025-10-01,100 largest,Commercial real estate,184,21
+2025-10-01,100 largest,Residential real estate,190,-1
+2025-10-01,100 largest,Farmland real estate,139,9
+2025-10-01,100 largest,Agricultural loans,171,73
+2025-10-01,100 largest,Leases,117,20
+2026-01-01,100 largest,All loans and leases,145,62
+2026-01-01,100 largest,Credit cards,280,367
+2026-01-01,100 largest,Other consumer,236,115
+2026-01-01,100 largest,Commercial and industrial,125,59
+2026-01-01,100 largest,Commercial real estate,178,18
+2026-01-01,100 largest,Residential real estate,199,-1
+2026-01-01,100 largest,Farmland real estate,148,2
+2026-01-01,100 largest,Agricultural loans,170,23
+2026-01-01,100 largest,Leases,114,33
+2026-04-01,100 largest,All loans and leases,140,61
+2026-04-01,100 largest,Credit cards,274,370
+2026-04-01,100 largest,Other consumer,243,118
+2026-04-01,100 largest,Commercial and industrial,117,59
+2026-04-01,100 largest,Commercial real estate,169,17
+2026-04-01,100 largest,Residential real estate,196,0
+2026-04-01,100 largest,Farmland real estate,144,4
+2026-04-01,100 largest,Agricultural loans,151,46
+2026-04-01,100 largest,Leases,118,32
+2026-07-01,100 largest,All loans and leases,137,59
+2026-07-01,100 largest,Credit cards,271,354
+2026-07-01,100 largest,Other consumer,241,132
+2026-07-01,100 largest,Commercial and industrial,115,54
+2026-07-01,100 largest,Commercial real estate,160,20
+2026-07-01,100 largest,Residential real estate,191,0
+2026-07-01,100 largest,Farmland real estate,143,-2
+2026-07-01,100 largest,Agricultural loans,149,36
+2026-07-01,100 largest,Leases,121,26
+2015-01-01,Other banks,All loans and leases,178,22
+2015-01-01,Other banks,Credit cards,340,359
+2015-01-01,Other banks,Other consumer,171,59
+2015-01-01,Other banks,Commercial and industrial,151,24
+2015-01-01,Other banks,Commercial real estate,173,10
+2015-01-01,Other banks,Residential real estate,228,15
+2015-01-01,Other banks,Farmland real estate,147,3
+2015-01-01,Other banks,Agricultural loans,67,5
+2015-01-01,Other banks,Leases,91,49
+2015-04-01,Other banks,All loans and leases,168,20
+2015-04-01,Other banks,Credit cards,351,365
+2015-04-01,Other banks,Other consumer,171,63
+2015-04-01,Other banks,Commercial and industrial,154,24
+2015-04-01,Other banks,Commercial real estate,158,9
+2015-04-01,Other banks,Residential real estate,211,12
+2015-04-01,Other banks,Farmland real estate,139,2
+2015-04-01,Other banks,Agricultural loans,65,5
+2015-04-01,Other banks,Leases,91,45
+2015-07-01,Other banks,All loans and leases,162,22
+2015-07-01,Other banks,Credit cards,354,379
+2015-07-01,Other banks,Other consumer,171,65
+2015-07-01,Other banks,Commercial and industrial,166,30
+2015-07-01,Other banks,Commercial real estate,143,11
+2015-07-01,Other banks,Residential real estate,206,10
+2015-07-01,Other banks,Farmland real estate,132,3
+2015-07-01,Other banks,Agricultural loans,66,6
+2015-07-01,Other banks,Leases,127,33
+2015-10-01,Other banks,All loans and leases,160,23
+2015-10-01,Other banks,Credit cards,280,345
+2015-10-01,Other banks,Other consumer,166,66
+2015-10-01,Other banks,Commercial and industrial,176,36
+2015-10-01,Other banks,Commercial real estate,133,9
+2015-10-01,Other banks,Residential real estate,210,10
+2015-10-01,Other banks,Farmland real estate,139,1
+2015-10-01,Other banks,Agricultural loans,75,8
+2015-10-01,Other banks,Leases,131,58
+2016-01-01,Other banks,All loans and leases,154,20
+2016-01-01,Other banks,Credit cards,303,366
+2016-01-01,Other banks,Other consumer,173,70
+2016-01-01,Other banks,Commercial and industrial,184,45
+2016-01-01,Other banks,Commercial real estate,123,3
+2016-01-01,Other banks,Residential real estate,201,9
+2016-01-01,Other banks,Farmland real estate,153,3
+2016-01-01,Other banks,Agricultural loans,92,17
+2016-01-01,Other banks,Leases,138,44
+2016-04-01,Other banks,All loans and leases,154,20
+2016-04-01,Other banks,Credit cards,309,378
+2016-04-01,Other banks,Other consumer,177,73
+2016-04-01,Other banks,Commercial and industrial,195,45
+2016-04-01,Other banks,Commercial real estate,116,4
+2016-04-01,Other banks,Residential real estate,197,7
+2016-04-01,Other banks,Farmland real estate,157,4
+2016-04-01,Other banks,Agricultural loans,93,13
+2016-04-01,Other banks,Leases,142,58
+2016-07-01,Other banks,All loans and leases,150,21
+2016-07-01,Other banks,Credit cards,306,379
+2016-07-01,Other banks,Other consumer,174,72
+2016-07-01,Other banks,Commercial and industrial,194,51
+2016-07-01,Other banks,Commercial real estate,113,3
+2016-07-01,Other banks,Residential real estate,188,7
+2016-07-01,Other banks,Farmland real estate,157,2
+2016-07-01,Other banks,Agricultural loans,100,17
+2016-07-01,Other banks,Leases,118,40
+2016-10-01,Other banks,All loans and leases,148,25
+2016-10-01,Other banks,Credit cards,329,465
+2016-10-01,Other banks,Other consumer,183,84
+2016-10-01,Other banks,Commercial and industrial,204,58
+2016-10-01,Other banks,Commercial real estate,106,5
+2016-10-01,Other banks,Residential real estate,180,5
+2016-10-01,Other banks,Farmland real estate,165,2
+2016-10-01,Other banks,Agricultural loans,106,20
+2016-10-01,Other banks,Leases,108,39
+2017-01-01,Other banks,All loans and leases,145,23
+2017-01-01,Other banks,Credit cards,353,474
+2017-01-01,Other banks,Other consumer,177,75
+2017-01-01,Other banks,Commercial and industrial,202,49
+2017-01-01,Other banks,Commercial real estate,99,2
+2017-01-01,Other banks,Residential real estate,176,7
+2017-01-01,Other banks,Farmland real estate,169,6
+2017-01-01,Other banks,Agricultural loans,113,16
+2017-01-01,Other banks,Leases,110,41
+2017-04-01,Other banks,All loans and leases,136,20
+2017-04-01,Other banks,Credit cards,403,468
+2017-04-01,Other banks,Other consumer,169,75
+2017-04-01,Other banks,Commercial and industrial,181,46
+2017-04-01,Other banks,Commercial real estate,96,3
+2017-04-01,Other banks,Residential real estate,166,6
+2017-04-01,Other banks,Farmland real estate,167,6
+2017-04-01,Other banks,Agricultural loans,112,18
+2017-04-01,Other banks,Leases,116,46
+2017-07-01,Other banks,All loans and leases,134,20
+2017-07-01,Other banks,Credit cards,543,789
+2017-07-01,Other banks,Other consumer,164,70
+2017-07-01,Other banks,Commercial and industrial,177,46
+2017-07-01,Other banks,Commercial real estate,94,3
+2017-07-01,Other banks,Residential real estate,166,4
+2017-07-01,Other banks,Farmland real estate,179,4
+2017-07-01,Other banks,Agricultural loans,115,13
+2017-07-01,Other banks,Leases,129,54
+2017-10-01,Other banks,All loans and leases,128,21
+2017-10-01,Other banks,Credit cards,557,734
+2017-10-01,Other banks,Other consumer,159,72
+2017-10-01,Other banks,Commercial and industrial,155,46
+2017-10-01,Other banks,Commercial real estate,89,4
+2017-10-01,Other banks,Residential real estate,165,4
+2017-10-01,Other banks,Farmland real estate,170,6
+2017-10-01,Other banks,Agricultural loans,116,13
+2017-10-01,Other banks,Leases,134,31
+2018-01-01,Other banks,All loans and leases,132,19
+2018-01-01,Other banks,Credit cards,607,769
+2018-01-01,Other banks,Other consumer,154,78
+2018-01-01,Other banks,Commercial and industrial,168,41
+2018-01-01,Other banks,Commercial real estate,91,1
+2018-01-01,Other banks,Residential real estate,157,3
+2018-01-01,Other banks,Farmland real estate,181,3
+2018-01-01,Other banks,Agricultural loans,127,14
+2018-01-01,Other banks,Leases,139,39
+2018-04-01,Other banks,All loans and leases,129,18
+2018-04-01,Other banks,Credit cards,618,756
+2018-04-01,Other banks,Other consumer,152,69
+2018-04-01,Other banks,Commercial and industrial,171,56
+2018-04-01,Other banks,Commercial real estate,87,1
+2018-04-01,Other banks,Residential real estate,155,3
+2018-04-01,Other banks,Farmland real estate,192,3
+2018-04-01,Other banks,Agricultural loans,131,18
+2018-04-01,Other banks,Leases,122,49
+2018-07-01,Other banks,All loans and leases,128,18
+2018-07-01,Other banks,Credit cards,592,781
+2018-07-01,Other banks,Other consumer,154,67
+2018-07-01,Other banks,Commercial and industrial,168,33
+2018-07-01,Other banks,Commercial real estate,86,2
+2018-07-01,Other banks,Residential real estate,157,3
+2018-07-01,Other banks,Farmland real estate,202,4
+2018-07-01,Other banks,Agricultural loans,136,17
+2018-07-01,Other banks,Leases,100,40
+2018-10-01,Other banks,All loans and leases,126,17
+2018-10-01,Other banks,Credit cards,561,759
+2018-10-01,Other banks,Other consumer,155,63
+2018-10-01,Other banks,Commercial and industrial,155,31
+2018-10-01,Other banks,Commercial real estate,85,3
+2018-10-01,Other banks,Residential real estate,152,3
+2018-10-01,Other banks,Farmland real estate,213,6
+2018-10-01,Other banks,Agricultural loans,146,19
+2018-10-01,Other banks,Leases,122,41
+2019-01-01,Other banks,All loans and leases,127,18
+2019-01-01,Other banks,Credit cards,554,711
+2019-01-01,Other banks,Other consumer,153,69
+2019-01-01,Other banks,Commercial and industrial,159,35
+2019-01-01,Other banks,Commercial real estate,84,6
+2019-01-01,Other banks,Residential real estate,148,3
+2019-01-01,Other banks,Farmland real estate,208,5
+2019-01-01,Other banks,Agricultural loans,147,18
+2019-01-01,Other banks,Leases,119,30
+2019-04-01,Other banks,All loans and leases,133,22
+2019-04-01,Other banks,Credit cards,657,660
+2019-04-01,Other banks,Other consumer,153,71
+2019-04-01,Other banks,Commercial and industrial,164,43
+2019-04-01,Other banks,Commercial real estate,84,4
+2019-04-01,Other banks,Residential real estate,158,3
+2019-04-01,Other banks,Farmland real estate,216,5
+2019-04-01,Other banks,Agricultural loans,164,28
+2019-04-01,Other banks,Leases,110,29
+2019-07-01,Other banks,All loans and leases,124,21
+2019-07-01,Other banks,Credit cards,601,676
+2019-07-01,Other banks,Other consumer,149,72
+2019-07-01,Other banks,Commercial and industrial,152,51
+2019-07-01,Other banks,Commercial real estate,84,4
+2019-07-01,Other banks,Residential real estate,154,3
+2019-07-01,Other banks,Farmland real estate,207,6
+2019-07-01,Other banks,Agricultural loans,158,21
+2019-07-01,Other banks,Leases,94,35
+2019-10-01,Other banks,All loans and leases,129,21
+2019-10-01,Other banks,Credit cards,668,708
+2019-10-01,Other banks,Other consumer,150,62
+2019-10-01,Other banks,Commercial and industrial,145,35
+2019-10-01,Other banks,Commercial real estate,83,3
+2019-10-01,Other banks,Residential real estate,156,3
+2019-10-01,Other banks,Farmland real estate,224,9
+2019-10-01,Other banks,Agricultural loans,205,18
+2019-10-01,Other banks,Leases,86,27
+2020-01-01,Other banks,All loans and leases,151,29
+2020-01-01,Other banks,Credit cards,716,741
+2020-01-01,Other banks,Other consumer,165,74
+2020-01-01,Other banks,Commercial and industrial,188,51
+2020-01-01,Other banks,Commercial real estate,104,10
+2020-01-01,Other banks,Residential real estate,171,4
+2020-01-01,Other banks,Farmland real estate,249,6
+2020-01-01,Other banks,Agricultural loans,192,22
+2020-01-01,Other banks,Leases,101,48
+2020-04-01,Other banks,All loans and leases,128,24
+2020-04-01,Other banks,Credit cards,562,774
+2020-04-01,Other banks,Other consumer,119,85
+2020-04-01,Other banks,Commercial and industrial,114,36
+2020-04-01,Other banks,Commercial real estate,98,7
+2020-04-01,Other banks,Residential real estate,162,2
+2020-04-01,Other banks,Farmland real estate,250,7
+2020-04-01,Other banks,Agricultural loans,197,18
+2020-04-01,Other banks,Leases,129,41
+2020-07-01,Other banks,All loans and leases,123,21
+2020-07-01,Other banks,Credit cards,510,655
+2020-07-01,Other banks,Other consumer,131,45
+2020-07-01,Other banks,Commercial and industrial,111,31
+2020-07-01,Other banks,Commercial real estate,95,8
+2020-07-01,Other banks,Residential real estate,154,2
+2020-07-01,Other banks,Farmland real estate,234,7
+2020-07-01,Other banks,Agricultural loans,196,30
+2020-07-01,Other banks,Leases,131,49
+2020-10-01,Other banks,All loans and leases,121,18
+2020-10-01,Other banks,Credit cards,504,568
+2020-10-01,Other banks,Other consumer,136,45
+2020-10-01,Other banks,Commercial and industrial,106,27
+2020-10-01,Other banks,Commercial real estate,95,6
+2020-10-01,Other banks,Residential real estate,159,1
+2020-10-01,Other banks,Farmland real estate,205,4
+2020-10-01,Other banks,Agricultural loans,159,15
+2020-10-01,Other banks,Leases,110,58
+2021-01-01,Other banks,All loans and leases,112,14
+2021-01-01,Other banks,Credit cards,462,492
+2021-01-01,Other banks,Other consumer,115,37
+2021-01-01,Other banks,Commercial and industrial,91,20
+2021-01-01,Other banks,Commercial real estate,88,5
+2021-01-01,Other banks,Residential real estate,149,1
+2021-01-01,Other banks,Farmland real estate,181,1
+2021-01-01,Other banks,Agricultural loans,144,6
+2021-01-01,Other banks,Leases,97,31
+2021-04-01,Other banks,All loans and leases,104,12
+2021-04-01,Other banks,Credit cards,419,497
+2021-04-01,Other banks,Other consumer,110,33
+2021-04-01,Other banks,Commercial and industrial,103,17
+2021-04-01,Other banks,Commercial real estate,80,4
+2021-04-01,Other banks,Residential real estate,137,-1
+2021-04-01,Other banks,Farmland real estate,164,3
+2021-04-01,Other banks,Agricultural loans,128,18
+2021-04-01,Other banks,Leases,88,16
+2021-07-01,Other banks,All loans and leases,100,11
+2021-07-01,Other banks,Credit cards,432,425
+2021-07-01,Other banks,Other consumer,107,42
+2021-07-01,Other banks,Commercial and industrial,115,14
+2021-07-01,Other banks,Commercial real estate,70,4
+2021-07-01,Other banks,Residential real estate,130,-1
+2021-07-01,Other banks,Farmland real estate,152,3
+2021-07-01,Other banks,Agricultural loans,116,3
+2021-07-01,Other banks,Leases,93,19
+2021-10-01,Other banks,All loans and leases,96,11
+2021-10-01,Other banks,Credit cards,461,450
+2021-10-01,Other banks,Other consumer,114,31
+2021-10-01,Other banks,Commercial and industrial,135,17
+2021-10-01,Other banks,Commercial real estate,61,3
+2021-10-01,Other banks,Residential real estate,118,-1
+2021-10-01,Other banks,Farmland real estate,140,2
+2021-10-01,Other banks,Agricultural loans,109,5
+2021-10-01,Other banks,Leases,112,13
+2022-01-01,Other banks,All loans and leases,97,12
+2022-01-01,Other banks,Credit cards,517,490
+2022-01-01,Other banks,Other consumer,122,50
+2022-01-01,Other banks,Commercial and industrial,152,12
+2022-01-01,Other banks,Commercial real estate,56,1
+2022-01-01,Other banks,Residential real estate,117,-1
+2022-01-01,Other banks,Farmland real estate,113,4
+2022-01-01,Other banks,Agricultural loans,90,6
+2022-01-01,Other banks,Leases,88,12
+2022-04-01,Other banks,All loans and leases,93,13
+2022-04-01,Other banks,Credit cards,599,569
+2022-04-01,Other banks,Other consumer,131,59
+2022-04-01,Other banks,Commercial and industrial,149,15
+2022-04-01,Other banks,Commercial real estate,52,0
+2022-04-01,Other banks,Residential real estate,113,-1
+2022-04-01,Other banks,Farmland real estate,106,1
+2022-04-01,Other banks,Agricultural loans,76,1
+2022-04-01,Other banks,Leases,94,31
+2022-07-01,Other banks,All loans and leases,93,15
+2022-07-01,Other banks,Credit cards,687,635
+2022-07-01,Other banks,Other consumer,131,69
+2022-07-01,Other banks,Commercial and industrial,165,16
+2022-07-01,Other banks,Commercial real estate,47,1
+2022-07-01,Other banks,Residential real estate,106,0
+2022-07-01,Other banks,Farmland real estate,99,2
+2022-07-01,Other banks,Agricultural loans,65,1
+2022-07-01,Other banks,Leases,96,9
+2022-10-01,Other banks,All loans and leases,92,17
+2022-10-01,Other banks,Credit cards,686,691
+2022-10-01,Other banks,Other consumer,137,92
+2022-10-01,Other banks,Commercial and industrial,162,19
+2022-10-01,Other banks,Commercial real estate,47,2
+2022-10-01,Other banks,Residential real estate,103,0
+2022-10-01,Other banks,Farmland real estate,98,-1
+2022-10-01,Other banks,Agricultural loans,62,2
+2022-10-01,Other banks,Leases,144,7
+2023-01-01,Other banks,All loans and leases,90,22
+2023-01-01,Other banks,Credit cards,725,816
+2023-01-01,Other banks,Other consumer,146,90
+2023-01-01,Other banks,Commercial and industrial,141,30
+2023-01-01,Other banks,Commercial real estate,50,1
+2023-01-01,Other banks,Residential real estate,100,1
+2023-01-01,Other banks,Farmland real estate,89,2
+2023-01-01,Other banks,Agricultural loans,60,4
+2023-01-01,Other banks,Leases,128,54
+2023-04-01,Other banks,All loans and leases,94,23
+2023-04-01,Other banks,Credit cards,744,859
+2023-04-01,Other banks,Other consumer,158,109
+2023-04-01,Other banks,Commercial and industrial,138,32
+2023-04-01,Other banks,Commercial real estate,56,2
+2023-04-01,Other banks,Residential real estate,103,1
+2023-04-01,Other banks,Farmland real estate,94,0
+2023-04-01,Other banks,Agricultural loans,68,4
+2023-04-01,Other banks,Leases,148,45
+2023-07-01,Other banks,All loans and leases,102,25
+2023-07-01,Other banks,Credit cards,754,865
+2023-07-01,Other banks,Other consumer,175,134
+2023-07-01,Other banks,Commercial and industrial,140,45
+2023-07-01,Other banks,Commercial real estate,66,3
+2023-07-01,Other banks,Residential real estate,109,0
+2023-07-01,Other banks,Farmland real estate,103,0
+2023-07-01,Other banks,Agricultural loans,70,3
+2023-07-01,Other banks,Leases,167,49
+2023-10-01,Other banks,All loans and leases,108,26
+2023-10-01,Other banks,Credit cards,785,939
+2023-10-01,Other banks,Other consumer,177,131
+2023-10-01,Other banks,Commercial and industrial,143,39
+2023-10-01,Other banks,Commercial real estate,74,5
+2023-10-01,Other banks,Residential real estate,113,0
+2023-10-01,Other banks,Farmland real estate,103,3
+2023-10-01,Other banks,Agricultural loans,64,8
+2023-10-01,Other banks,Leases,185,53
+2024-01-01,Other banks,All loans and leases,113,29
+2024-01-01,Other banks,Credit cards,780,953
+2024-01-01,Other banks,Other consumer,182,138
+2024-01-01,Other banks,Commercial and industrial,156,45
+2024-01-01,Other banks,Commercial real estate,79,7
+2024-01-01,Other banks,Residential real estate,114,1
+2024-01-01,Other banks,Farmland real estate,104,1
+2024-01-01,Other banks,Agricultural loans,72,4
+2024-01-01,Other banks,Leases,215,51
+2024-04-01,Other banks,All loans and leases,121,29
+2024-04-01,Other banks,Credit cards,778,950
+2024-04-01,Other banks,Other consumer,181,143
+2024-04-01,Other banks,Commercial and industrial,164,52
+2024-04-01,Other banks,Commercial real estate,91,6
+2024-04-01,Other banks,Residential real estate,120,1
+2024-04-01,Other banks,Farmland real estate,103,1
+2024-04-01,Other banks,Agricultural loans,69,4
+2024-04-01,Other banks,Leases,203,45
+2024-07-01,Other banks,All loans and leases,126,28
+2024-07-01,Other banks,Credit cards,744,947
+2024-07-01,Other banks,Other consumer,181,138
+2024-07-01,Other banks,Commercial and industrial,168,47
+2024-07-01,Other banks,Commercial real estate,98,5
+2024-07-01,Other banks,Residential real estate,126,1
+2024-07-01,Other banks,Farmland real estate,108,1
+2024-07-01,Other banks,Agricultural loans,76,15
+2024-07-01,Other banks,Leases,215,106
+2024-10-01,Other banks,All loans and leases,127,29
+2024-10-01,Other banks,Credit cards,714,928
+2024-10-01,Other banks,Other consumer,183,141
+2024-10-01,Other banks,Commercial and industrial,171,53
+2024-10-01,Other banks,Commercial real estate,100,7
+2024-10-01,Other banks,Residential real estate,128,1
+2024-10-01,Other banks,Farmland real estate,115,1
+2024-10-01,Other banks,Agricultural loans,76,3
+2024-10-01,Other banks,Leases,201,84
+2025-01-01,Other banks,All loans and leases,138,30
+2025-01-01,Other banks,Credit cards,719,891
+2025-01-01,Other banks,Other consumer,182,147
+2025-01-01,Other banks,Commercial and industrial,187,54
+2025-01-01,Other banks,Commercial real estate,108,10
+2025-01-01,Other banks,Residential real estate,133,1
+2025-01-01,Other banks,Farmland real estate,128,1
+2025-01-01,Other banks,Agricultural loans,103,11
+2025-01-01,Other banks,Leases,216,65
+2025-04-01,Other banks,All loans and leases,138,33
+2025-04-01,Other banks,Credit cards,707,862
+2025-04-01,Other banks,Other consumer,181,148
+2025-04-01,Other banks,Commercial and industrial,182,62
+2025-04-01,Other banks,Commercial real estate,111,11
+2025-04-01,Other banks,Residential real estate,133,1
+2025-04-01,Other banks,Farmland real estate,132,2
+2025-04-01,Other banks,Agricultural loans,96,17
+2025-04-01,Other banks,Leases,193,83
+2025-07-01,Other banks,All loans and leases,137,33
+2025-07-01,Other banks,Credit cards,672,882
+2025-07-01,Other banks,Other consumer,178,147
+2025-07-01,Other banks,Commercial and industrial,175,52
+2025-07-01,Other banks,Commercial real estate,114,13
+2025-07-01,Other banks,Residential real estate,136,1
+2025-07-01,Other banks,Farmland real estate,127,1
+2025-07-01,Other banks,Agricultural loans,98,8
+2025-07-01,Other banks,Leases,183,87
+2025-10-01,Other banks,All loans and leases,141,32
+2025-10-01,Other banks,Credit cards,660,826
+2025-10-01,Other banks,Other consumer,176,173
+2025-10-01,Other banks,Commercial and industrial,178,57
+2025-10-01,Other banks,Commercial real estate,121,7
+2025-10-01,Other banks,Residential real estate,141,2
+2025-10-01,Other banks,Farmland real estate,129,0
+2025-10-01,Other banks,Agricultural loans,98,7
+2025-10-01,Other banks,Leases,163,153
+2026-01-01,Other banks,All loans and leases,146,34
+2026-01-01,Other banks,Credit cards,645,804
+2026-01-01,Other banks,Other consumer,175,147
+2026-01-01,Other banks,Commercial and industrial,179,59
+2026-01-01,Other banks,Commercial real estate,125,12
+2026-01-01,Other banks,Residential real estate,145,2
+2026-01-01,Other banks,Farmland real estate,131,2
+2026-01-01,Other banks,Agricultural loans,96,9
+2026-01-01,Other banks,Leases,141,62
+2026-04-01,Other banks,All loans and leases,147,30
+2026-04-01,Other banks,Credit cards,652,778
+2026-04-01,Other banks,Other consumer,174,147
+2026-04-01,Other banks,Commercial and industrial,187,49
+2026-04-01,Other banks,Commercial real estate,127,10
+2026-04-01,Other banks,Residential real estate,146,2
+2026-04-01,Other banks,Farmland real estate,133,1
+2026-04-01,Other banks,Agricultural loans,98,9
+2026-04-01,Other banks,Leases,131,92
+2026-07-01,Other banks,All loans and leases,150,34
+2026-07-01,Other banks,Credit cards,673,756
+2026-07-01,Other banks,Other consumer,172,150
+2026-07-01,Other banks,Commercial and industrial,198,61
+2026-07-01,Other banks,Commercial real estate,131,12
+2026-07-01,Other banks,Residential real estate,146,2
+2026-07-01,Other banks,Farmland real estate,140,1
+2026-07-01,Other banks,Agricultural loans,99,15
+2026-07-01,Other banks,Leases,127,61

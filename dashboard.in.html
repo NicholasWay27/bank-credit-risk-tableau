@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bank credit risk | Portfolio review</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#eff3f7;color:#152f49;font:15px/1.48 "Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+header{background:#122c46;color:white;border-top:5px solid #56cfb0}
+header>div,main{max-width:1250px;margin:auto;padding:23px 30px}
+h1,h2,p{margin:0}h1{font-size:clamp(26px,3vw,39px);letter-spacing:-.04em;line-height:1.25;margin:5px 0}h2{font-size:20px;line-height:1.35;letter-spacing:-.02em}
+small,label,.tag{font-weight:700;font-size:11px;text-transform:uppercase;letter-spacing:.11em}
+.tag{color:#87dbc8}header p{color:#d4e5f3}
+.split,.filters,.legend,.controls{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.filters{margin-bottom:15px}.controls,.legend{justify-content:flex-start}
+select,button{font:600 14px "Segoe UI",Arial;border:1px solid #b7c8d6;background:white;color:#153959;padding:9px 12px;border-radius:5px;cursor:pointer}
+select{display:block;margin-top:4px}button:hover,select:hover{background:#e7eff7}
+:focus-visible{outline:3px solid #c36512;outline-offset:2px}
+.controls{align-items:flex-end}.legend{font-size:14px;font-weight:650}.a{color:#1559a1}.b{color:#007766}
+.a:before,.b:before{content:"";display:inline-block;width:10px;height:10px;background:currentColor;border-radius:50%;margin-right:6px}
+.b:before{border-radius:1px}
+.cards,.grid{display:grid;gap:14px;grid-template-columns:repeat(3,1fr)}
+.grid{grid-template-columns:1fr 1fr;margin-bottom:14px}
+section,article{border-radius:9px;background:white;border:1px solid #d6e1ec;padding:19px 22px;min-width:0}
+article{border-top:4px solid #1559a1}article:nth-child(2){border-color:#007d73}article:last-child{border-color:#506881}
+.big{font-size:32px;font-weight:700;letter-spacing:-.035em;margin:3px 0}
+.note,small,footer{color:#47617a}.note,footer{font-size:13px}.call{margin:14px 0;background:#dbf0eb;border-left:4px solid #087769;padding:13px 18px}
+svg{display:block;width:100%;min-width:405px}table{border-collapse:collapse;width:100%;font-size:14px;text-align:right;white-space:nowrap;margin-top:10px}th,td{padding:10px 9px;border-bottom:1px solid #e1e8ee}
+th{font-size:12px;color:#46607a}td:first-child,th:first-child{text-align:left}.select{padding:0;border:0;text-decoration:underline;background:transparent;color:#14645d;font-weight:600}
+.scroll{overflow:auto}tr.active{background:#e5f3ef}tbody tr:hover{background:#f0f6fb}.opposite{color:#ae4113;font-weight:650}
+section+section,footer,details{margin-top:14px}summary{cursor:pointer;color:#1559a1;font-weight:650}details p{max-width:950px;margin:10px 0}a{color:#105aa2}
+@media(max-width:850px){.grid{grid-template-columns:1fr}header>div,main{padding:16px}section,article{padding:14px}.cards{gap:8px}.big{font-size:25px}}
+@media(max-width:600px){.cards{grid-template-columns:1fr}article{display:flex;align-items:center;gap:10px;justify-content:space-between;flex-wrap:wrap}.big{font-size:22px}.controls{gap:8px}.note{font-size:12px}}
+</style></head>
+<body><header><div><div class="tag">Credit risk &nbsp; / &nbsp; U.S. commercial banks &nbsp; • &nbsp; 2015 Q1 – 2026 Q3</div>
+<h1>Where are loss rates highest?</h1>
+<p>In 2026 Q3, banks outside the largest 100 had a lower overall net charge-off rate but a higher rate on credit cards.</p></div></header>
+<main>
+<div class="filters"><div class="controls">
+<label>Loan portfolio<select id="loan"></select></label>
+<label>Quarters ahead<select id="h"><option>1</option><option>2</option><option>3</option><option>4</option></select></label>
+<button id="reset">Reset</button></div>
+<div class="legend"><span class="a">100 largest banks</span><span class="b">Other banks</span></div></div>
+<div class="cards" id="kpi"></div><p id="take" class="call" aria-live="polite"></p>
+<div class="grid">
+<section><h2>Delinquency rate</h2><p class="note">Share of balances delinquent at quarter end</p><div class="scroll" id="del"></div></section>
+<section><h2>Net charge-off rate</h2><p class="note">Net losses relative to average balances, annualized</p><div class="scroll" id="loss"></div></section></div>
+<section><div class="split"><h2>Where did net charge-off rates rise?</h2><span class="note">2026 Q3 · Select a row label to update the trends</span></div>
+<div class="scroll" id="markets"></div><p class="note">Gap = other banks minus 100 largest. Annual changes use the same quarter last year. 100 basis points (bp) = 1 percentage point.</p></section>
+<section><h2 id="timing"></h2><p class="note">Compare the direction of annual changes. A single quarter counts once per group and horizon.</p>
+<div class="scroll" id="counts"></div><p class="call" id="context"></p>
+<details><summary>Inspect paired quarters and exceptions</summary><div class="scroll" style="max-height:370px" id="pairs"></div></details>
+<details><summary>Definitions and limits</summary>
+<p>The Federal Reserve ranks the largest 100 commercial banks by consolidated assets. The remaining commercial banks form the other group. Membership and portfolio mix can change. The overall rate comes directly from the Board. The displayed loan categories are not additive.</p>
+<p>Delinquency includes loans at least 30 days past due and accruing interest, plus nonaccrual loans. Net charge-offs deduct recoveries and can be negative. Both series are seasonally adjusted. A negative net rate means recoveries exceeded charge-offs.</p>
+<p>For each quarter with a year of history, compare the year-over-year change in delinquency with the year-over-year change in the charge-off rate one to four quarters later. Exclude missing follow-up. A zero change in either measure is flat. Annual comparisons overlap, so these counts are descriptive and cannot track individual borrowers or establish causality.</p></details></section>
+<footer>Source · <a href="https://www.federalreserve.gov/releases/chargeoff/">Federal Reserve Board</a> · December 1, 2026 release · Offline companion to the Tableau workbook</footer>
+</main><script>
+const data=__RATES__;
+const $=s=>document.getElementById(s), groups=['100 largest','Other banks'];
+const bp=n=>(n>0?'+':'')+n+' bp', pct=n=>(n/100).toFixed(2)+'%',period=i=>(2015+Math.floor(i/4))+' Q'+(i%4+1);
+const yoy=(a,i,k)=>a[i][k]-a[i-4][k];
+function table(cols,rows){
+ return '<table><thead><tr>'+cols.map(x=>'<th>'+x+'</th>').join('')+'</tr></thead><tbody>'+rows.join('')+'</tbody></table>';
+}
+const row=(xs,c='')=>'<tr class="'+c+'">'+xs.map(v=>'<td>'+v+'</td>').join('')+'</tr>';
+function chart(series,k){
+ const vals=series.flatMap(a=>a.map(v=>v[k]));
+ const step=[5,10,20,25,50,100,200,250,300,400,500].find(s=>(Math.max(0,...vals)-Math.min(0,...vals))<=5*s);
+ const low=Math.floor(Math.min(0,...vals)/step)*step, high=Math.ceil(Math.max(...vals)/step)*step;
+ const x=i=>56+444*i/46,y=n=>18+184*(high-n)/(high-low);
+ let out='<svg viewBox="0 0 525 243" role="img" aria-label="'+$('loan').value+' '+(k?'net charge-off':'delinquency')+' rate by bank group. Hover over a point for the rate.">';
+ for(let m=low;m<=high;m+=step)out+='<path d="M56 '+y(m)+'H500" stroke="'+(m?'#dae4ef':'#7891a1')+'"/><text x="47" y="'+(y(m)+4)+'" text-anchor="end" font-size="12" fill="#42566b">'+pct(m)+'</text>';
+ for(let i=0;i<46;i+=8)out+='<text x="'+x(i)+'" y="229" text-anchor="middle" font-size="12" fill="#42566b">'+period(i).slice(0,4)+'</text>';
+ series.forEach((a,g)=>{
+  const color=g?'#007d73':'#1559a1';
+  out+='<polyline stroke="'+color+'" stroke-width="2.8" fill="none" points="'+a.map((v,i)=>x(i)+','+y(v[k])).join(' ')+'"/>';
+  a.forEach((v,i)=>{out+='<rect x="'+(x(i)-3)+'" y="'+(y(v[k])-3)+'" width="6" height="6" rx="'+(g?0:3)+'" fill="'+color+'"><title>'+groups[g]+' · '+period(i)+' · '+pct(v[k])+'</title></rect>'});
+ });
+ return out+'</svg>';
+}
+function render(){
+ const p=$('loan').value,a=data[p],h=+$('h').value,end=46;
+ const rate=a.map(xs=>xs[end][1]),gap=rate[1]-rate[0],change=a.map(xs=>yoy(xs,end,1));
+ const card=(t,m,b)=>'<article><small>'+t+'</small><div class="big">'+m+'</div><p class="note">'+b+'</p></article>';
+ $('kpi').innerHTML=groups.map((g,i)=>card(g+' · net charge-offs',pct(rate[i]),bp(change[i])+' year over year')).join('')+card('2026 Q3 · gap',bp(gap),'Other banks minus 100 largest');
+ $('take').textContent=p+'  /  '+(gap?'The net charge-off rate was higher at '+(gap>0?'other banks.':'the 100 largest banks.'):'Both groups had the same net charge-off rate.')+' At other banks it '+(change[1]?'moved from '+pct(a[1][42][1])+' to '+pct(rate[1])+' over the year.':'was unchanged over the year.');
+ $('del').innerHTML=chart(a,0);$('loss').innerHTML=chart(a,1);
+ $('markets').innerHTML=table(['Portfolio','100 largest','Annual Δ','Other banks','Annual Δ','Gap'],Object.entries(data).map(([name,[l,r]])=>row(['<button class="select" data-loan="'+name+'">'+name+'</button>',pct(l[end][1]),bp(yoy(l,end,1)),pct(r[end][1]),bp(yoy(r,end,1)),bp(r[end][1]-l[end][1])],p===name?'active':'')));
+ $('timing').textContent='When delinquency rose, did losses rise '+h+' quarter'+(h>1?'s':'')+' later?';
+ const all=[],totals=[];
+ a.forEach((xs,g)=>{
+  let same=0,flat=0,opp=0,rise=0,both=0;
+  for(let i=4;i<=end-h;i++){
+   let x=yoy(xs,i,0),z=yoy(xs,i+h,1);
+   if(x*z===0)flat++;else if(x*z>0)same++;else opp++;
+   if(x>0){rise++;if(z>0)both++}
+   all.push(row([groups[g],period(i),pct(xs[i][0]),bp(x),period(i+h),pct(xs[i+h][1]),bp(z),x*z<0?'Opposite':x*z>0?'Same':'Flat'],x*z<0?'opposite':''));
+  }
+  totals.push(row([groups[g],same+opp+flat,same,opp,flat,rise,both]));
+ });
+ $('counts').innerHTML=table(['Group','Pairs','Same direction','Opposite','Flat','Delinquency rose','Both rose'],totals);
+ $('context').textContent='The last '+h+' starting quarter'+(h>1?'s lack':' lacks')+' a complete follow-up. These observations overlap and do not track individual loans.';
+ $('pairs').innerHTML=table(['Group','Start','Delinquency','Annual Δ','Follow-up','Net charge-offs','Annual Δ','Direction'],all);
+}
+$('loan').innerHTML=Object.keys(data).map(k=>'<option>'+k+'</option>').join('');
+$('loan').onchange=render;$('h').onchange=render;
+$('reset').onclick=()=>{$('loan').value='Credit cards';$('h').value='1';render()};
+document.addEventListener('click',e=>{if(e.target.dataset.loan){$('loan').value=e.target.dataset.loan;render()}});
+$('reset').onclick();
+</script></body></html>
