@@ -4,7 +4,9 @@
 
 In 2026 Q3, U.S. commercial banks outside the largest 100 had a lower annualized net charge-off rate overall (0.34% vs. 0.59%). For credit cards, those same banks had more than twice the rate of the largest 100 (7.56% vs. 3.54%).
 
-![The net charge-off gap for other banks relative to the 100 largest switches from minus 25 basis points overall to plus 402 basis points for credit cards.](comparison.svg)
+![Tableau comparison of nine loan portfolios with credit card delinquency and net charge-off trends for both bank groups.](previews/portfolio-comparison.png)
+
+[Compare the gaps in basis points](comparison.svg)
 
 ## What I would flag in a quarterly review
 
@@ -23,6 +25,8 @@ Download [Credit risk.twbx](Credit%20risk.twbx) and open it locally in Tableau. 
 ## How often did higher delinquency precede higher loss rates?
 
 For each bank group and portfolio, I compare delinquency with the same quarter a year earlier. For a horizon of one quarter, I then compare the **next** quarter’s net charge-off rate with its own year-earlier value. This keeps the seasonal comparison consistent. Each difference is in basis points (100 bp = 1 percentage point).
+
+![One quarter ahead, card loss rates rose after delinquency rose in 24 of 25 quarters for the largest banks and 19 of 23 for other banks.](previews/timing.png)
 
 | Credit cards | Horizon | Loss rate rose across all eligible pairs | Loss rate rose after delinquency rose |
 |---|---:|---:|---:|
